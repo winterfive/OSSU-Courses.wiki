@@ -6,11 +6,11 @@ The OSSU curriculum is a complete education in computer science using online mat
 
 Courses must:
 
-    Be open for enrollment
-    Run regularly (ideally in self-paced format, otherwise running at least once a month or so)
-    Fulfill the academic requirements of OSSU
-    Fit neatly into the progression of the curriculum with respect to topics and difficulty level
-    Be of generally high quality in teaching materials and pedagogical principles.
+Be open for enrollment
+Run regularly (ideally in self-paced format, otherwise running at least once a month or so)
+Fulfill the academic requirements of OSSU
+Fit neatly into the progression of the curriculum with respect to topics and difficulty level
+Be of generally high quality in teaching materials and pedagogical principles.
 
 # The Courses
 
